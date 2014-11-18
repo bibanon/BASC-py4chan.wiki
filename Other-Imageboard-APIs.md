@@ -10,15 +10,15 @@ The Bibliotheca Anonoma StoryCorps mandates that all JSON in the chan.arc follow
 
 > If the 4chan API starts to change their variables (which I doubt they will do), we will need to define our own...
 
-## 4chan
-
-The 4chan API was one of Moot's most important reforms. The API eased the load on 4chan's servers by allowing mobile apps to obtain thread data in a more robust way, instead of having to 
-
 ### Old 4chan archives
 
 Before the advent of the 4chan API, threads were saved by using the "right-click save as" function in most browsers. This saved a direct snapshot of 4chan's HTML output.
 
 We need to convert this HTML output back into 4chan API, for the `chan.arc` standard. Perhaps we will need to invent a tool called **BASC Anakronos** to do this.
+
+## 4chan
+
+The 4chan API was one of Moot's most important reforms. The API eased the load on 4chan's servers by allowing mobile apps to obtain thread data in a more robust way, instead of having to 
 
 ## 420chan
 
