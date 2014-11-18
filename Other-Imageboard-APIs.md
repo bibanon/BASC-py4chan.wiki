@@ -10,6 +10,8 @@ The Bibliotheca Anonoma StoryCorps mandates that all JSON in the chan.arc follow
 
 > If the 4chan API starts to change their variables (which I doubt they will do), we will need to define our own...
 
+**Note:** chan.arc's still in pretty heavy development. We are actually defining our own specifications with it, for the JSON and the various files inside the folder (not all following 4chan's JSON API). Once I have something I think is decent I'll promote _chan.arc_ to version ``1.0`` and in BASC-Archiver we can put things in proper places according to the chan.arc specs (using the chan_arc Py library). Most of the JSON chan.arc makes/specifies provides similar information to what comes out of 4chan's APIs of course, but I am making it a bunch more extensible and useful for when we throw other imageboards and other archiving sites in there. Might be good to hold off on creating a rigid standard for this right at the second, leave BASC-Archiver mostly focused on 4chan for now and write some other imageboard classes once the chan.arc stuff is properly sorted out and written up.
+
 ### Old 4chan archives
 
 Before the advent of the 4chan API, threads were saved by using the "right-click save as" function in most browsers. This saved a direct snapshot of 4chan's HTML output.
