@@ -18,7 +18,7 @@ The 4chan API was one of Moot's most important reforms. The API eased the load o
 
 Before the advent of the 4chan API, threads were saved by using the "right-click save as" function in most browsers. This saved a direct snapshot of 4chan's HTML output.
 
-We need to convert this HTML output back into 4chan API, for the `chan.arc` standard. Perhaps we will need to invent a tool called **BASC Anachronos** to do this.
+We need to convert this HTML output back into 4chan API, for the `chan.arc` standard. Perhaps we will need to invent a tool called **BASC Anakronos** to do this.
 
 ## 420chan
 
