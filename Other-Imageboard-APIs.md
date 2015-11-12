@@ -20,18 +20,52 @@ We need to convert this HTML output back into 4chan API, for the `chan.arc` stan
 
 ## 4chan
 
-The 4chan API was one of Moot's most important reforms. The API eased the load on 4chan's servers by allowing mobile apps to obtain thread data in a more robust way, instead of having to 
+The 4chan API was one of Moot's most important reforms. The API eased the load on 4chan's servers by allowing mobile apps to obtain thread data in a more robust way, instead of having to update it every few seconds.
 
 ## 420chan
+
+[py420chan](https://github.com/bibanon/py420chan), based on BASC-py4chan.
 
 ## FoolFuuka
 
 The new FoolFuuka based 4chan archivers use a unique API that predates the 4chan API. Thus, it uses many different tags. 
 
-## 7chan
+## KusabaX
 
-7chan does not have an API. However, the Chanu developer might have [a secret API made just for them.](https://7chan.org/7ch/res/8107.html)
+One of the most popular imageboard engines of the past, and possibly the most poorly designed, and is riddled with security holes. It has no API.
 
-## Other chans
+We need to create some sort of BeautifulSoup wrapper over this.
 
-All the other chans usually do not support an API, since they predate the idea. We will have to use BeautifulSoup to parse the HTML directly.
+### 7chan
+
+7chan were the initial developers of KusabaX, and still use it to this day. However, Kusaba is notoriously poorly designed, and 7chan's KusabaX does not have an API to this day. 
+
+However the devs are open to the idea, as one of the admins suggested to the Chanu developer that they could [have an API made just for them.](https://7chan.org/7ch/res/8107.html)
+
+## Tinyboard
+
+Tinyboard was an imageboard engine developed by SaveTheInternet of 4chon. It became a popular engine as an alternative to the aging KusabaX.
+
+### Ponychan
+
+Ctrl-S has developed a BeautifulSoup parser to archive this site. Hopefully it can be extended to work across all Tinyboard chans.
+
+### vichan
+
+Vichan is an imageboard engine that significantly overhaul of Tinyboard's source code, which was designed by 4chon's admin SaveTheInternet.
+
+One of Vichan's major innovations was the introduction of an API similar to the 4chan API.
+
+### 8chan (Infinity)
+
+[py8chan](http://github.com/bibanon/py8chan) - Based on BASC-py4chan.
+
+8chan currently uses Infinity, which is a fork of Vichan that inherits it's API and adds user board creation and multiple images in a single post.
+
+### Infinity-Next
+
+8chan is developing a brand new Lumen framework that dispenses with ancient tradition and brings in modern systems to increase efficiency. Hopefully, they will keep their API the same.
+
+## Other Engines
+
+Most of the other chans don't support an API, since they predate the idea. We will have to use BeautifulSoup to parse the HTML directly.
